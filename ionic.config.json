@@ -1,0 +1,7 @@
+{
+  "name": "appIonicNuevo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
